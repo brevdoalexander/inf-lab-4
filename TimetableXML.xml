@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<timetable>
+  <day> #
+    <name>"Понедельник"</name>
+    <lessons>
+      <lesson>
+        <time>"09:50 - 11:00"</time>
+        <subject>"Основы дискретной математики (базовый уровень)"</subject>
+        <teacher>"Поляков Владимир Иванович"</teacher>
+        <location>"ауд. 2337, Кронверкский пр., д.49"</location>
+      </lesson>
+      <lesson>
+        <time>"11:30 - 13:00"</time>
+        <subject>"Основы дискретной математики (базовый уровень)"</subject>
+        <teacher>"Поляков Владимир Иванович"</teacher>
+        <location>"ауд. 2337, Кронверкский пр., д.49"</location>
+      </lesson>
+      <lesson>
+        <time>"13:30 - 15:00"</time>
+        <subject>"Основы профессиональной деятельности"</subject>
+        <teacher>"Деменев Тимур Гурбанович"</teacher>
+        <location>"ауд. 1333, Кронверкский пр., д.49"</location>
+      </lesson>
+      <lesson>
+        <time>"15:30 - 17:00"</time>
+        <subject>"Основы профессиональной деятельности"</subject>
+        <teacher>"Деменев Тимур Гурбанович"</teacher>
+        <location>"ауд. 1333, Кронверкский пр., д.49"</location>
+      </lesson>
+    </lessons>
+  </day>
+  <day>
+    <name>"Суббота"</name>
+    <lessons>
+      <lesson>
+        <time>"09:50 - 11:00"</time>
+        <subject>"Программирование"</subject>
+        <teacher>"Выдра Андрей Михайлович"</teacher>
+        <location>"ауд. 1320, Кронверкский пр., д.49"</location>
+      </lesson>
+      <lesson>
+        <time>"11:30 - 13:00"</time>
+        <subject>"Программирование"</subject>
+        <teacher>"Выдра Андрей Михайлович"</teacher>
+        <location>"ауд. 1320, Кронверкский пр., д.49"</location>
+      </lesson>
+    </lessons>
+  </day>
+</timetable>
